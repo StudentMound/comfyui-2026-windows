@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_comfyui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ComfyUI is a node-graph front end and inference engine for diffusion models, and version 0.50.0 was tagged on 23 December 2026. The repository moved from comfyanonymous to the Comfy Org account, where it sits under GPL-3.0 with roughly 153k stars. Instead of a prompt box and a few sliders, you get a canvas: loaders, samplers, encoders and output nodes are wired together, and every workflow saves as a JSON file you can share or drop into an API call.
@@ -27,7 +27,7 @@ On Windows there are two local routes: Comfy Desktop from comfy.org/download, wh
 ![Simple ComfyUI text-to-image graph with Load CLIP, Load VAE, EmptySD3LatentImage, CLIP Text Encode and sampler nodes wired together](screenshots/comfyui-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_comfyui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -144,7 +144,7 @@ Use the download button on this page — it opens the ComfyUI 2026 0.50.0 offlin
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_comfyui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
