@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="ComfyUI 2026 logo" width="96"></p>
 <h1 align="center">ComfyUI 2026</h1>
 <p align="center">Node-graph engine for local image, video, audio and 3D generation, with a Windows desktop installer and a portable build</p>
-<p align="center"><b>ComfyUI 2026 0.50.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>ComfyUI 2026 0.50.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.50.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,35 +22,35 @@ On Windows there are two local routes: Comfy Desktop from comfy.org/download, wh
 
 ## Screenshots
 
-![ComfyUI 0.50.x interface with the Load Image, Upscale Image and Save Image nodes on the canvas and the parameters panel open on the right](screenshots/comfyui_interface.jpg)
+![ComfyUI 0.50.x interface with the Load Image, Upscale Image and Save Image nodes on the canvas and the parameters panel open on the right](screenshots/comfyui-2026-1.jpg)
 
-![Simple ComfyUI text-to-image graph with Load CLIP, Load VAE, EmptySD3LatentImage, CLIP Text Encode and sampler nodes wired together](screenshots/comfyui_workflow.jpg)
+![Simple ComfyUI text-to-image graph with Load CLIP, Load VAE, EmptySD3LatentImage, CLIP Text Encode and sampler nodes wired together](screenshots/comfyui-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Node graph workflow:** Loaders, text encoders, samplers, decoders and save nodes sit on a canvas and pass tensors along wires. Workflows store as JSON, and dragging an image, video or audio file made in ComfyUI back onto the canvas restores the graph that produced it, seed included.
-
 - **One engine, many model families:** Image models from SD 1.5 and SDXL through Flux, Qwen Image, Z-Image, HiDream and Ideogram, video from Wan, LTX-Video and HunyuanVideo, audio from ACE-Step and Stable Audio, 3D from Hunyuan3D and TRELLIS, plus depth, segmentation and upscalers like SeedVR2.
-
 - **Desktop and portable options:** Comfy Desktop is an installer that creates and updates base builds and manages custom nodes for you. The portable build is a self-contained folder for people who want to move it between machines or keep several versions side by side.
-
 - **Memory management:** Smart VRAM handling, model offloading, partial graph re-execution and quantized model support. Version 0.50.0 also optimizes resident quantized weights for GEMM and bumps comfy-kitchen to 0.2.45.
-
 - **App Mode:** Turn a finished graph into a small form-style app with only the inputs that matter exposed, so someone who does not read node graphs can run the workflow from a clean panel.
-
 - **Subgraphs and templates:** Reusable subgraphs keep big graphs readable, and the bundled workflow library ships maintained templates. Version 0.50.0 updates templates to v0.11.144 and the frontend package to 1.62.3.
-
 - **ComfyUI-Manager:** Custom nodes install, update and get pinned from inside the app through ComfyUI-Manager, bumped to 4.7 in this release. Custom nodes add support for new model architectures, video pipelines and utility nodes.
-
 - **Local API and offline mode:** Every workflow can run through the local HTTP API for scripts and pipelines. Start with --offline to disable paid Comfy API nodes and keep everything on the machine, or --disable-partner-nodes to drop only the API nodes.
-
 - **High bit depth media:** Saves and loads 16-bit PNG, 32-bit EXR and 10-bit AVIF, including HDR sources, which matters once a workflow ends in a video or VFX pipeline instead of a web image.
 
-## How it works
+## What's new in 0.50.0
+
+- **Node graph workflow**
+- **One engine, many model families**
+- **Desktop and portable options**
+- **Memory management**
+
+## How to install
 
 1. Download Comfy Desktop from comfy.org/download and run the Windows x64 installer, or unzip the portable build into a folder you control. The ARM64 installer needs an NVIDIA GPU for local runs.
 2. On first launch the desktop app offers to create a base build. Point it at a drive with at least 4.85 GB free and pick the GPU backend it detects; it downloads the runtime and the starting workflows.
@@ -144,6 +146,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: comfyui 2026 · comfyui 2026 free download · comfyui 2026 full version · comfyui 2026 offline installer · comfyui 2026 windows 11 · comfyui 2026 windows 10 · comfyui 2026 setup · comfyui 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
