@@ -32,7 +32,6 @@ On Windows there are two local routes: Comfy Desktop from comfy.org/download, wh
 
 ## Features
 
-
 - **Node graph workflow:** Loaders, text encoders, samplers, decoders and save nodes sit on a canvas and pass tensors along wires. Workflows store as JSON, and dragging an image, video or audio file made in ComfyUI back onto the canvas restores the graph that produced it, seed included.
 - **One engine, many model families:** Image models from SD 1.5 and SDXL through Flux, Qwen Image, Z-Image, HiDream and Ideogram, video from Wan, LTX-Video and HunyuanVideo, audio from ACE-Step and Stable Audio, 3D from Hunyuan3D and TRELLIS, plus depth, segmentation and upscalers like SeedVR2.
 - **Desktop and portable options:** Comfy Desktop is an installer that creates and updates base builds and manages custom nodes for you. The portable build is a self-contained folder for people who want to move it between machines or keep several versions side by side.
@@ -138,7 +137,6 @@ Use the download button on this page — it opens the ComfyUI 2026 0.50.0 offlin
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -146,9 +144,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_comfyui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: comfyui 2026 · comfyui 2026 free download · comfyui 2026 full version · comfyui 2026 offline installer · comfyui 2026 windows 11 · comfyui 2026 windows 10 · comfyui 2026 setup · comfyui 2026 x64*
 
 ## Credits
 
